@@ -1,0 +1,19 @@
+# Python venv
+backend/venv/
+
+# Node modules
+frontend/node_modules/
+
+# Env files
+*.env
+*.env.local
+*.env.development
+*.env.production
+
+# Next.js build files
+frontend/.next/
+frontend/out/
+
+# OS / IDE
+.DS_Store
+*.log
